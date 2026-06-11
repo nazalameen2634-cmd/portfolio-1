@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nazal Ameen | Web Developer & Graphic Designer</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Portfolio of Nazal Ameen, a multidisciplinary Web Developer, Graphic Designer, and 3D Artist. Explores premium interactive interfaces and creative design assets.">
+  <meta name="keywords" content="Nazal Ameen, Web Developer, Graphic Designer, 3D Artist, UI/UX, CGI, Portfolio, Creative Developer">
+  <meta name="author" content="Nazal Ameen">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nazalameen.dev">
+  <meta property="og:title" content="Nazal Ameen | Web Developer & Graphic Designer">
+  <meta property="og:description" content="Explore the creative developer portfolio of Nazal Ameen. Beautifully designed interactive web applications and detailed 3D designs.">
+  <meta property="og:image" content="assets/portfolio-preview.jpg">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://nazalameen.dev">
+  <meta property="twitter:title" content="Nazal Ameen | Web Developer & Graphic Designer">
+  <meta property="twitter:description" content="Explore the creative developer portfolio of Nazal Ameen. Beautifully designed interactive web applications and detailed 3D designs.">
+  <meta property="twitter:image" content="assets/portfolio-preview.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/logo.png">
+
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Background Particle Network -->
+  <canvas id="particle-canvas"></canvas>
+
+  <!-- Background Ambient Glows -->
+  <div class="bg-glow-container">
+    <div class="bg-glow-orb orb-1"></div>
+    <div class="bg-glow-orb orb-2"></div>
+  </div>
+
+  <!-- Header / Navigation -->
+  <header id="nav-header">
+    <div class="container">
+      <a href="#hero" class="logo" id="logo-link">
+        NAZAL <span>AMEEN</span>
+      </a>
+      
+      <button class="menu-toggle" id="menu-btn" aria-label="Toggle Navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav id="nav-menu">
+        <ul>
+          <li><a href="#hero" class="nav-link active" id="nav-hero-link">Home</a></li>
+          <li><a href="#about" class="nav-link" id="nav-about-link">About</a></li>
+          <li><a href="#skills" class="nav-link" id="nav-skills-link">Skills</a></li>
+          <li><a href="#portfolio" class="nav-link" id="nav-portfolio-link">Portfolio</a></li>
+          <li><a href="#sandbox" class="nav-link" id="nav-sandbox-link">Sandbox</a></li>
+          <li><a href="#contact" class="nav-link" id="nav-contact-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero">
+      <div class="container">
+        <div class="hero-content">
+          <span class="hero-subtitle">Interactive Digital Crafting</span>
+          <h1 class="hero-title">Elevating Code<br>Through Design.</h1>
+          <div class="hero-roles">
+            I am a <span id="role-text">Web Developer</span><span class="role-cursor"></span>
+          </div>
+          <p class="hero-desc">
+            A developer and designer focused on bridging visual aesthetics with high-performance engineering. Building custom web interfaces and modern CGI assets in zero-gravity space.
+          </p>
+          <div class="cta-group">
+            <a href="#portfolio" class="btn btn-primary" id="cta-work-btn">
+              View Work <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSfG2ArftaeQZc8fk8qmkIcFK9NoADOCOklNvZ4dsDTv0cVEFw/viewform?usp=header" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" id="cta-contact-btn">
+              Contact Me <i class="fa-regular fa-envelope"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-subtitle">Who I Am</span>
+          <h2 class="section-title">Merging Technology & Artistry</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-image-wrapper reveal reveal-delay-1">
+            <img src="assets/about-visual.jpg" alt="Creative portrait of Nazal Ameen representing code and design merge" class="about-image">
+          </div>
+          
+          <div class="about-text reveal reveal-delay-2">
+            <h3>Hi, I'm Nazal Ameen.</h3>
+            <p>
+              I am a passionate Web Developer, Graphic Designer, and 3D Artist. My journey started with a fascination for graphics, which quickly led me to translate digital drawings into interactive code on the web. 
+            </p>
+            <p>
+              Today, I build premium, motion-heavy websites that don't just work—they feel alive. I specialize in custom frontend engineering, clean branding design, and immersive 3D/CGI visual assets.
+            </p>
+            <p>
+              By combining robust development practices with artistic design principles, I create web experiences that captivate users the moment they load the page.
+            </p>
+
+            <div class="about-stats">
+              <div class="stat-item">
+                <h4>50+</h4>
+                <p>Projects Done</p>
+              </div>
+              <div class="stat-item">
+                <h4>4+</h4>
+                <p>Years Experience</p>
+              </div>
+              <div class="stat-item">
+                <h4>100%</h4>
+                <p>Creative Mind</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-subtitle">Capabilities</span>
+          <h2 class="section-title">My Tech & Design Stack</h2>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Web Development -->
+          <div class="glass-card skills-card dev reveal reveal-delay-1">
+            <h3><i class="fa-solid fa-code"></i> Web Development</h3>
+            <div class="skills-list">
+              <div class="skill-item-bar" data-percent="92">
+                <div class="skill-info">
+                  <span class="skill-name">HTML5 / CSS3 / ES6+ Javascript</span>
+                  <span class="skill-percentage">92%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill"></div>
+                </div>
+              </div>
+
+              <div class="skill-item-bar" data-percent="85">
+                <div class="skill-info">
+                  <span class="skill-name">React / Next.js Frameworks</span>
+                  <span class="skill-percentage">85%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill"></div>
+                </div>
+              </div>
+
+              <div class="skill-item-bar" data-percent="80">
+                <div class="skill-info">
+                  <span class="skill-name">Node.js / REST APIs</span>
+                  <span class="skill-percentage">80%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Graphic Design -->
+          <div class="glass-card skills-card design reveal reveal-delay-2">
+            <h3><i class="fa-solid fa-palette"></i> Graphic Design</h3>
+            <div class="skills-list">
+              <div class="skill-item-bar" data-percent="95">
+                <div class="skill-info">
+                  <span class="skill-name">Adobe Creative Suite (PS, AI)</span>
+                  <span class="skill-percentage">95%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill"></div>
+                </div>
+              </div>
+
+              <div class="skill-item-bar" data-percent="88">
+                <div class="skill-info">
+                  <span class="skill-name">UI/UX Layout Design (Figma)</span>
+                  <span class="skill-percentage">88%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill"></div>
+                </div>
+              </div>
+
+              <div class="skill-item-bar" data-percent="90">
+                <div class="skill-info">
+                  <span class="skill-name">Branding & Corporate Identity</span>
+                  <span class="skill-percentage">90%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive & 3D -->
+          <div class="glass-card skills-card interactive reveal reveal-delay-3">
+            <h3><i class="fa-solid fa-cube"></i> 3D & Motion</h3>
+            <div class="skills-list">
+              <div class="skill-item-bar" data-percent="85">
+                <div class="skill-info">
+                  <span class="skill-name">3D Modeling & CGI (Maya / Blender)</span>
+                  <span class="skill-percentage">85%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill"></div>
+                </div>
+              </div>
+
+              <div class="skill-item-bar" data-percent="82">
+                <div class="skill-info">
+                  <span class="skill-name">Texturing & Shading (Adobe Substance)</span>
+                  <span class="skill-percentage">82%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill"></div>
+                </div>
+              </div>
+
+              <div class="skill-item-bar" data-percent="88">
+                <div class="skill-info">
+                  <span class="skill-name">CSS Animations & Canvas Physics</span>
+                  <span class="skill-percentage">88%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-subtitle">My Work</span>
+          <h2 class="section-title">Selected Projects</h2>
+        </div>
+
+        <div class="portfolio-filters reveal">
+          <button class="filter-btn active" data-filter="all">All Projects</button>
+          <button class="filter-btn" data-filter="dev">Development</button>
+          <button class="filter-btn" data-filter="design">Design</button>
+          <button class="filter-btn" data-filter="cgi">3D & CGI</button>
+        </div>
+
+        <div class="portfolio-grid">
+          <!-- Project 1 -->
+          <div class="portfolio-item reveal reveal-delay-1" data-category="dev">
+            <img src="assets/project-dev-1.jpg" alt="Interactive web application portfolio mockup">
+            <div class="portfolio-overlay">
+              <span class="portfolio-category">Development</span>
+              <h3>Synapse AI Dashboard</h3>
+              <div class="portfolio-tags">
+                <span>React</span>
+                <span>Node.js</span>
+                <span>ChartJS</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="portfolio-item reveal reveal-delay-2" data-category="design">
+            <img src="assets/project-design-1.jpg" alt="Modern minimalist brand identity and guidelines showcase">
+            <div class="portfolio-overlay">
+              <span class="portfolio-category">Design</span>
+              <h3>Nova Corporate Branding</h3>
+              <div class="portfolio-tags">
+                <span>Illustrator</span>
+                <span>Figma</span>
+                <span>Identity</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="portfolio-item reveal reveal-delay-3" data-category="cgi">
+            <img src="assets/project-cgi-1.jpg" alt="3D glassmorphic sphere and futuristic geometric scene render">
+            <div class="portfolio-overlay">
+              <span class="portfolio-category">3D & CGI</span>
+              <h3>Zero Gravity Glass Spheres</h3>
+              <div class="portfolio-tags">
+                <span>Maya</span>
+                <span>Substance Painter</span>
+                <span>CGI</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 4 -->
+          <div class="portfolio-item reveal reveal-delay-1" data-category="dev">
+            <img src="assets/project-dev-2.jpg" alt="Liquid transition animation on landing page preview">
+            <div class="portfolio-overlay">
+              <span class="portfolio-category">Development</span>
+              <h3>Liquid Motion Portal</h3>
+              <div class="portfolio-tags">
+                <span>Three.js</span>
+                <span>WebGL</span>
+                <span>GSAP</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 5 -->
+          <div class="portfolio-item reveal reveal-delay-2" data-category="design">
+            <img src="assets/project-design-2.jpg" alt="Smart home mobile interface screens with glassmorphic cards">
+            <div class="portfolio-overlay">
+              <span class="portfolio-category">Design</span>
+              <h3>Aether Mobile App UI</h3>
+              <div class="portfolio-tags">
+                <span>Figma</span>
+                <span>UI/UX</span>
+                <span>Mobile</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 6 -->
+          <div class="portfolio-item reveal reveal-delay-3" data-category="cgi">
+            <img src="assets/project-cgi-2.jpg" alt="Glowing neon mechanical core detailed 3D model">
+            <div class="portfolio-overlay">
+              <span class="portfolio-category">3D & CGI</span>
+              <h3>Neon Mechanical Core</h3>
+              <div class="portfolio-tags">
+                <span>Blender</span>
+                <span>Cinema 4D</span>
+                <span>Octane</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sandbox TUI Section (IDE / Agent Visuals) -->
+    <section id="sandbox">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-subtitle">Visual Sandbox</span>
+          <h2 class="section-title">The Interactive Workspace</h2>
+        </div>
+
+        <div class="sandbox-container reveal">
+          <p class="sandbox-desc">
+            Toggle between my Developer Workspace and my Designer Sandbox to preview my build process in real time. Powered by agentic orchestration.
+          </p>
+
+          <!-- IDE Window Mockup -->
+          <div class="ide-window">
+            <div class="ide-header">
+              <div class="ide-dots">
+                <span class="ide-dot ide-dot-red"></span>
+                <span class="ide-dot ide-dot-yellow"></span>
+                <span class="ide-dot ide-dot-green"></span>
+                <div class="ide-tabs">
+                  <span class="ide-tab active" id="tab-editor"><i class="fa-solid fa-code"></i> developer.js</span>
+                  <span class="ide-tab" id="tab-terminal"><i class="fa-solid fa-terminal"></i> terminal.sh</span>
+                </div>
+              </div>
+              
+              <div class="ide-mode-selector">
+                <button class="ide-mode-btn active" id="btn-mode-code">Code Mode</button>
+                <button class="ide-mode-btn" id="btn-mode-design">Design Mode</button>
+              </div>
+            </div>
+
+            <div class="ide-body">
+              <!-- Sidebar -->
+              <div class="ide-sidebar">
+                <span class="sidebar-title">Workspace</span>
+                <ul class="sidebar-links">
+                  <li class="active"><a href="#"><i class="fa-solid fa-folder-open"></i> src/</a></li>
+                  <li><a href="#"><i class="fa-brands fa-js"></i> developer.js</a></li>
+                  <li><a href="#"><i class="fa-brands fa-css3-alt"></i> styles.css</a></li>
+                  <li><a href="#"><i class="fa-regular fa-image"></i> assets/</a></li>
+                </ul>
+              </div>
+
+              <!-- Main Content View -->
+              <div class="ide-content" id="ide-content-pane">
+                <!-- Code View -->
+                <div class="ide-code-view" id="pane-code">
+                  <div class="code-line">
+                    <span class="line-num">1</span>
+                    <span class="line-text"><span class="code-keyword">const</span> <span class="code-entity">creator</span> = {</span>
+                  </div>
+                  <div class="code-line">
+                    <span class="line-num">2</span>
+                    <span class="line-text">  name: <span class="code-string">"Nazal Ameen"</span>,</span>
+                  </div>
+                  <div class="code-line">
+                    <span class="line-num">3</span>
+                    <span class="line-text">  skills: [<span class="code-string">"Development"</span>, <span class="code-string">"Design"</span>, <span class="code-string">"CGI"</span>],</span>
+                  </div>
+                  <div class="code-line">
+                    <span class="line-num">4</span>
+                    <span class="line-text">  philosophy: <span class="code-string">"Elevate code through premium design tokens."</span></span>
+                  </div>
+                  <div class="code-line">
+                    <span class="line-num">5</span>
+                    <span class="line-text">};</span>
+                  </div>
+                  <div class="code-line">
+                    <span class="line-num">6</span>
+                    <span class="line-text"></span>
+                  </div>
+                  <div class="code-line">
+                    <span class="line-num">7</span>
+                    <span class="line-text"><span class="code-keyword">function</span> <span class="code-entity">initializePortfolio</span>() {</span>
+                  </div>
+                  <div class="code-line">
+                    <span class="line-num">8</span>
+                    <span class="line-text">  <span class="code-entity">console</span>.<span class="code-entity">log</span>(<span class="code-string">"Initializing zero-gravity core..."</span>);</span>
+                  </div>
+                  <div class="code-line">
+                    <span class="line-num">9</span>
+                    <span class="line-text">  <span class="code-keyword">return</span> <span class="code-entity">creator</span>.skills.<span class="code-entity">map</span>(skill => <span class="code-string">`Deploying ${skill}...`</span>);</span>
+                  </div>
+                  <div class="code-line">
+                    <span class="line-num">10</span>
+                    <span class="line-text">}</span>
+                  </div>
+                  <div class="code-line">
+                    <span class="line-num">11</span>
+                    <span class="line-text"><span class="code-entity">initializePortfolio</span>();</span>
+                  </div>
+                </div>
+
+                <!-- Terminal View (Hidden by default) -->
+                <div class="terminal-output" id="pane-terminal" style="display: none;">
+                  <div class="terminal-line">
+                    <span class="terminal-prompt">$</span>
+                    <span>npm run dev</span>
+                  </div>
+                  <div class="terminal-line">
+                    <span class="terminal-info">> nazal-portfolio@2.0.0 dev</span>
+                  </div>
+                  <div class="terminal-line">
+                    <span class="terminal-info">> vite --host</span>
+                  </div>
+                  <div class="terminal-line">
+                    <span class="terminal-success">  VITE v4.3.9  ready in 284 ms</span>
+                  </div>
+                  <div class="terminal-line">
+                    <span>  ➜  Local:   http://localhost:5173/</span>
+                  </div>
+                  <div class="terminal-line">
+                    <span class="terminal-info">  ➜  loading dynamic particles core... done.</span>
+                  </div>
+                  <div class="terminal-line">
+                    <span class="terminal-info">  ➜  rendering 3D SVG layout engine... ready.</span>
+                  </div>
+                  <div class="terminal-line">
+                    <span class="terminal-success">  ✔ Compiled successfully.</span>
+                  </div>
+                  <div class="terminal-line">
+                    <span class="terminal-prompt">$</span>
+                    <span id="terminal-typer"></span><span class="role-cursor"></span>
+                  </div>
+                </div>
+
+                <!-- Graphics View (Toggled via button) -->
+                <div class="ide-graphics-view" id="pane-graphics">
+                  <div class="graphics-canvas-container">
+                    <div class="sandbox-glow-bg"></div>
+                    <!-- Wireframe SVG Mockup -->
+                    <svg class="wireframe-svg" viewBox="0 0 100 100">
+                      <circle cx="50" cy="50" r="35" />
+                      <circle cx="50" cy="50" r="20" />
+                      <circle cx="50" cy="50" r="8" />
+                      <path d="M 50 15 L 50 85 M 15 50 L 85 50" />
+                      <path d="M 25 25 L 75 75 M 25 75 L 75 25" />
+                    </svg>
+                    <svg class="wireframe-svg magenta" viewBox="0 0 100 100" style="position: absolute; transform: rotate(45deg);">
+                      <path d="M 50 15 L 85 50 L 50 85 L 15 50 Z" />
+                      <circle cx="50" cy="50" r="5" />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+      <div class="container">
+        <div class="glass-card contact-card reveal">
+          <span class="section-subtitle">Let's Collaborate</span>
+          <h2>Start A Project Together</h2>
+          <p>
+            Have an idea for a premium website, unique brand identity, or 3D art request? Click below to reach out, and let's build something exceptional.
+          </p>
+          <a href="https://docs.google.com/forms/d/e/1FAIpQLSfG2ArftaeQZc8fk8qmkIcFK9NoADOCOklNvZ4dsDTv0cVEFw/viewform?usp=header" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="final-contact-btn">
+            Get In Touch <i class="fa-regular fa-paper-plane"></i>
+          </a>
+          
+          <div class="social-links">
+            <a href="https://www.linkedin.com/in/nazal-ameen-0619823a8?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSfG2ArftaeQZc8fk8qmkIcFK9NoADOCOklNvZ4dsDTv0cVEFw/viewform?usp=header" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Google Form">
+              <i class="fa-solid fa-file-signature"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-logo">
+        NAZAL <span>AMEEN</span>
+      </div>
+      <div>
+        &copy; 2026 Nazal Ameen. All rights reserved. Crafted in zero gravity.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script File -->
+  <script src="script.js"></script>
+</body>
+</html>
